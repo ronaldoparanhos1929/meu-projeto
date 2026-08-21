@@ -1,2 +1,2 @@
-mensagem = 'Hello World' 
+mensagem = 'Hello World VSCODE' 
 print(mensagem)
