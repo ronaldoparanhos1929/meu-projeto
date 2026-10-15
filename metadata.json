@@ -1,0 +1,6 @@
+{
+  "name": "Sistema CJI3",
+  "description": "Sistema CJI3 Web com leitura de TXT e extração de relatório gerencial em Excel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
