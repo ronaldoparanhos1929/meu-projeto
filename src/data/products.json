@@ -20,7 +20,12 @@
       "finish": "Brilho tradicional",
       "printArea": "20 cm x 9 cm"
     },
-    "colors": [{ "name": "Branca", "hex": "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Branca",
+        "hex": "#FFFFFF"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -29,11 +34,25 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-branca.svg",
-    "gallery": ["images/demo/prod-caneca-branca.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-branca.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-colorida", "prod-caneca-magica", "prod-caneca-preta"],
-    "tags": ["caneca", "branca", "tradicional", "ceramica", "325ml", "presente", "brinde"],
+    "relatedProductIds": [
+      "prod-caneca-colorida",
+      "prod-caneca-magica",
+      "prod-caneca-preta"
+    ],
+    "tags": [
+      "caneca",
+      "branca",
+      "tradicional",
+      "ceramica",
+      "325ml",
+      "presente",
+      "brinde"
+    ],
     "isFeatured": true,
     "isBestseller": true,
     "isNew": false,
@@ -68,7 +87,12 @@
       "material": "Cerâmica preta resinada",
       "finish": "Preto brilho com tarja sublimática"
     },
-    "colors": [{ "name": "Preta", "hex": "#1E293B" }],
+    "colors": [
+      {
+        "name": "Preta",
+        "hex": "#1E293B"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -77,11 +101,24 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-preta.svg",
-    "gallery": ["images/demo/prod-caneca-preta.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-preta.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-magica", "prod-caneca-cromada", "prod-caneca-branca"],
-    "tags": ["caneca", "preta", "escura", "masculino", "profissoes", "gamer"],
+    "relatedProductIds": [
+      "prod-caneca-magica",
+      "prod-caneca-cromada",
+      "prod-caneca-branca"
+    ],
+    "tags": [
+      "caneca",
+      "preta",
+      "escura",
+      "masculino",
+      "profissoes",
+      "gamer"
+    ],
     "isFeatured": true,
     "isBestseller": true,
     "isNew": false,
@@ -116,7 +153,12 @@
       "material": "Cerâmica com película termossensível",
       "finish": "Preto termocrômico"
     },
-    "colors": [{ "name": "Preta Mágica", "hex": "#111827" }],
+    "colors": [
+      {
+        "name": "Preta Mágica",
+        "hex": "#111827"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -125,11 +167,24 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-magica.svg",
-    "gallery": ["images/demo/prod-caneca-magica.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-magica.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-preta", "prod-caneca-alca-coracao", "prod-caneca-branca"],
-    "tags": ["caneca", "magica", "termossensivel", "surpresa", "namorados", "presente"],
+    "relatedProductIds": [
+      "prod-caneca-preta",
+      "prod-caneca-alca-coracao",
+      "prod-caneca-branca"
+    ],
+    "tags": [
+      "caneca",
+      "magica",
+      "termossensivel",
+      "surpresa",
+      "namorados",
+      "presente"
+    ],
     "isFeatured": true,
     "isBestseller": true,
     "isNew": false,
@@ -165,12 +220,30 @@
       "finish": "Brilho com detalhe colorido"
     },
     "colors": [
-      { "name": "Rosa", "hex": "#EC4899" },
-      { "name": "Azul Royal", "hex": "#2563EB" },
-      { "name": "Vermelha", "hex": "#DC2626" },
-      { "name": "Amarela", "hex": "#EAB308" },
-      { "name": "Verde", "hex": "#16A34A" },
-      { "name": "Preta", "hex": "#1E293B" }
+      {
+        "name": "Rosa",
+        "hex": "#EC4899"
+      },
+      {
+        "name": "Azul Royal",
+        "hex": "#2563EB"
+      },
+      {
+        "name": "Vermelha",
+        "hex": "#DC2626"
+      },
+      {
+        "name": "Amarela",
+        "hex": "#EAB308"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16A34A"
+      },
+      {
+        "name": "Preta",
+        "hex": "#1E293B"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -180,11 +253,24 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-colorida.svg",
-    "gallery": ["images/demo/prod-caneca-colorida.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-colorida.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-branca", "prod-caneca-com-colher", "prod-caneca-alca-coracao"],
-    "tags": ["caneca", "colorida", "interior colorido", "alca colorida", "infantil", "tematica"],
+    "relatedProductIds": [
+      "prod-caneca-branca",
+      "prod-caneca-com-colher",
+      "prod-caneca-alca-coracao"
+    ],
+    "tags": [
+      "caneca",
+      "colorida",
+      "interior colorido",
+      "alca colorida",
+      "infantil",
+      "tematica"
+    ],
     "isFeatured": true,
     "isBestseller": false,
     "isNew": false,
@@ -220,9 +306,18 @@
       "finish": "Alça coração"
     },
     "colors": [
-      { "name": "Rosa", "hex": "#EC4899" },
-      { "name": "Vermelha", "hex": "#DC2626" },
-      { "name": "Branca", "hex": "#FFFFFF" }
+      {
+        "name": "Rosa",
+        "hex": "#EC4899"
+      },
+      {
+        "name": "Vermelha",
+        "hex": "#DC2626"
+      },
+      {
+        "name": "Branca",
+        "hex": "#FFFFFF"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -232,11 +327,25 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-coracao.svg",
-    "gallery": ["images/demo/prod-caneca-coracao.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-coracao.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-glitter", "prod-caneca-perolada", "prod-caneca-colorida"],
-    "tags": ["caneca", "coracao", "alca coracao", "amor", "maes", "namorados", "feminino"],
+    "relatedProductIds": [
+      "prod-caneca-glitter",
+      "prod-caneca-perolada",
+      "prod-caneca-colorida"
+    ],
+    "tags": [
+      "caneca",
+      "coracao",
+      "alca coracao",
+      "amor",
+      "maes",
+      "namorados",
+      "feminino"
+    ],
     "isFeatured": true,
     "isBestseller": true,
     "isNew": false,
@@ -272,9 +381,18 @@
       "finish": "Cintilante / Glitter"
     },
     "colors": [
-      { "name": "Prata", "hex": "#CBD5E1" },
-      { "name": "Rosa", "hex": "#F472B6" },
-      { "name": "Dourada", "hex": "#FBBF24" }
+      {
+        "name": "Prata",
+        "hex": "#CBD5E1"
+      },
+      {
+        "name": "Rosa",
+        "hex": "#F472B6"
+      },
+      {
+        "name": "Dourada",
+        "hex": "#FBBF24"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -284,11 +402,23 @@
     "priceTiers": [],
     "availability": "sob_encomenda",
     "image": "images/demo/prod-caneca-glitter.svg",
-    "gallery": ["images/demo/prod-caneca-glitter.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-glitter.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-perolada", "prod-caneca-cromada", "prod-caneca-alca-coracao"],
-    "tags": ["caneca", "glitter", "brilho", "feminino", "festa"],
+    "relatedProductIds": [
+      "prod-caneca-perolada",
+      "prod-caneca-cromada",
+      "prod-caneca-alca-coracao"
+    ],
+    "tags": [
+      "caneca",
+      "glitter",
+      "brilho",
+      "feminino",
+      "festa"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": true,
@@ -323,8 +453,14 @@
       "finish": "Efeito mármore"
     },
     "colors": [
-      { "name": "Branco Mármore", "hex": "#E2E8F0" },
-      { "name": "Rosa Mármore", "hex": "#FBCFE8" }
+      {
+        "name": "Branco Mármore",
+        "hex": "#E2E8F0"
+      },
+      {
+        "name": "Rosa Mármore",
+        "hex": "#FBCFE8"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -334,11 +470,22 @@
     "priceTiers": [],
     "availability": "sob_encomenda",
     "image": "images/demo/prod-caneca-marmorizada.svg",
-    "gallery": ["images/demo/prod-caneca-marmorizada.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-marmorizada.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-perolada", "prod-caneca-cromada"],
-    "tags": ["caneca", "marmorizada", "marmore", "elegante", "profissoes"],
+    "relatedProductIds": [
+      "prod-caneca-perolada",
+      "prod-caneca-cromada"
+    ],
+    "tags": [
+      "caneca",
+      "marmorizada",
+      "marmore",
+      "elegante",
+      "profissoes"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": true,
@@ -372,7 +519,12 @@
       "material": "Cerâmica perolada",
       "finish": "Perolado"
     },
-    "colors": [{ "name": "Pérola", "hex": "#F8FAFC" }],
+    "colors": [
+      {
+        "name": "Pérola",
+        "hex": "#F8FAFC"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -381,11 +533,22 @@
     "priceTiers": [],
     "availability": "sob_encomenda",
     "image": "images/demo/prod-caneca-perolada.svg",
-    "gallery": ["images/demo/prod-caneca-perolada.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-perolada.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-marmorizada", "prod-caneca-glitter"],
-    "tags": ["caneca", "perolada", "casamento", "madrinha", "maes"],
+    "relatedProductIds": [
+      "prod-caneca-marmorizada",
+      "prod-caneca-glitter"
+    ],
+    "tags": [
+      "caneca",
+      "perolada",
+      "casamento",
+      "madrinha",
+      "maes"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": true,
@@ -420,9 +583,18 @@
       "finish": "Espelhado metalizado"
     },
     "colors": [
-      { "name": "Dourada", "hex": "#D97706" },
-      { "name": "Prata", "hex": "#94A3B8" },
-      { "name": "Rosé", "hex": "#FB7185" }
+      {
+        "name": "Dourada",
+        "hex": "#D97706"
+      },
+      {
+        "name": "Prata",
+        "hex": "#94A3B8"
+      },
+      {
+        "name": "Rosé",
+        "hex": "#FB7185"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -432,11 +604,23 @@
     "priceTiers": [],
     "availability": "sob_encomenda",
     "image": "images/demo/prod-caneca-cromada.svg",
-    "gallery": ["images/demo/prod-caneca-cromada.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-cromada.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-glitter", "prod-caneca-preta"],
-    "tags": ["caneca", "cromada", "dourada", "prata", "metalizada", "premium"],
+    "relatedProductIds": [
+      "prod-caneca-glitter",
+      "prod-caneca-preta"
+    ],
+    "tags": [
+      "caneca",
+      "cromada",
+      "dourada",
+      "prata",
+      "metalizada",
+      "premium"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": true,
@@ -470,9 +654,18 @@
       "finish": "Neon vibrante"
     },
     "colors": [
-      { "name": "Rosa Neon", "hex": "#F43F5E" },
-      { "name": "Verde Neon", "hex": "#22C55E" },
-      { "name": "Laranja Neon", "hex": "#F97316" }
+      {
+        "name": "Rosa Neon",
+        "hex": "#F43F5E"
+      },
+      {
+        "name": "Verde Neon",
+        "hex": "#22C55E"
+      },
+      {
+        "name": "Laranja Neon",
+        "hex": "#F97316"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -482,11 +675,22 @@
     "priceTiers": [],
     "availability": "sob_encomenda",
     "image": "images/demo/prod-caneca-neon.svg",
-    "gallery": ["images/demo/prod-caneca-neon.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-neon.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-colorida", "prod-caneca-glitter"],
-    "tags": ["caneca", "neon", "vibrante", "games", "humor"],
+    "relatedProductIds": [
+      "prod-caneca-colorida",
+      "prod-caneca-glitter"
+    ],
+    "tags": [
+      "caneca",
+      "neon",
+      "vibrante",
+      "games",
+      "humor"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": true,
@@ -521,9 +725,18 @@
       "finish": "Bicolor com suporte para colher"
     },
     "colors": [
-      { "name": "Azul", "hex": "#0EA5E9" },
-      { "name": "Rosa", "hex": "#EC4899" },
-      { "name": "Preta", "hex": "#1E293B" }
+      {
+        "name": "Azul",
+        "hex": "#0EA5E9"
+      },
+      {
+        "name": "Rosa",
+        "hex": "#EC4899"
+      },
+      {
+        "name": "Preta",
+        "hex": "#1E293B"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -533,11 +746,22 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-colher.svg",
-    "gallery": ["images/demo/prod-caneca-colher.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-colher.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-colorida", "prod-caneca-cafezinho"],
-    "tags": ["caneca", "colher", "cafe", "escritorio", "profissoes"],
+    "relatedProductIds": [
+      "prod-caneca-colorida",
+      "prod-caneca-cafezinho"
+    ],
+    "tags": [
+      "caneca",
+      "colher",
+      "cafe",
+      "escritorio",
+      "profissoes"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": false,
@@ -570,7 +794,12 @@
       "material": "Cerâmica resinada",
       "finish": "Brilho tradicional"
     },
-    "colors": [{ "name": "Branca", "hex": "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Branca",
+        "hex": "#FFFFFF"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -579,11 +808,22 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-caneca-cafezinho.svg",
-    "gallery": ["images/demo/prod-caneca-cafezinho.svg"],
+    "gallery": [
+      "images/demo/prod-caneca-cafezinho.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-branca", "prod-caneca-colher"],
-    "tags": ["caneca", "cafezinho", "expresso", "kit", "cafe"],
+    "relatedProductIds": [
+      "prod-caneca-branca",
+      "prod-caneca-colher"
+    ],
+    "tags": [
+      "caneca",
+      "cafezinho",
+      "expresso",
+      "kit",
+      "cafe"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": false,
@@ -616,7 +856,12 @@
       "material": "Malha poliéster macia para sublimação",
       "finish": "Gola redonda ou V (consulte disponibilidade)"
     },
-    "colors": [{ "name": "Branca", "hex": "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Branca",
+        "hex": "#FFFFFF"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -625,11 +870,22 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-camisa.svg",
-    "gallery": ["images/demo/prod-camisa.svg"],
+    "gallery": [
+      "images/demo/prod-camisa.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-branca", "prod-almofada"],
-    "tags": ["camisa", "camiseta", "evento", "familia", "aniversario"],
+    "relatedProductIds": [
+      "prod-caneca-branca",
+      "prod-almofada"
+    ],
+    "tags": [
+      "camisa",
+      "camiseta",
+      "evento",
+      "familia",
+      "aniversario"
+    ],
     "isFeatured": true,
     "isBestseller": false,
     "isNew": false,
@@ -657,7 +913,12 @@
       "dimensions": "15x15 cm ou 20x20 cm",
       "material": "Cerâmica resinada brilhante"
     },
-    "colors": [{ "name": "Branco Brilho", "hex": "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Branco Brilho",
+        "hex": "#FFFFFF"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -666,11 +927,22 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-azulejo.svg",
-    "gallery": ["images/demo/prod-azulejo.svg"],
+    "gallery": [
+      "images/demo/prod-azulejo.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-almofada", "prod-caneca-branca"],
-    "tags": ["azulejo", "decoracao", "quadro", "foto", "homenagem"],
+    "relatedProductIds": [
+      "prod-almofada",
+      "prod-caneca-branca"
+    ],
+    "tags": [
+      "azulejo",
+      "decoracao",
+      "quadro",
+      "foto",
+      "homenagem"
+    ],
     "isFeatured": true,
     "isBestseller": false,
     "isNew": false,
@@ -699,8 +971,14 @@
       "material": "Alumínio ou Inox sublimável"
     },
     "colors": [
-      { "name": "Branco", "hex": "#FFFFFF" },
-      { "name": "Prata", "hex": "#CBD5E1" }
+      {
+        "name": "Branco",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Prata",
+        "hex": "#CBD5E1"
+      }
     ],
     "price": null,
     "promoPrice": null,
@@ -710,11 +988,22 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-squeeze.svg",
-    "gallery": ["images/demo/prod-squeeze.svg"],
+    "gallery": [
+      "images/demo/prod-squeeze.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-copo-personalizado", "prod-caneca-branca"],
-    "tags": ["squeeze", "garrafa", "academia", "infantil", "escola"],
+    "relatedProductIds": [
+      "prod-copo-personalizado",
+      "prod-caneca-branca"
+    ],
+    "tags": [
+      "squeeze",
+      "garrafa",
+      "academia",
+      "infantil",
+      "escola"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": false,
@@ -742,7 +1031,12 @@
       "capacity": "Consulte modelos disponíveis",
       "material": "Diversos materiais conforme modelo"
     },
-    "colors": [{ "name": "Consulte cores", "hex": "#0E5A6F" }],
+    "colors": [
+      {
+        "name": "Consulte cores",
+        "hex": "#0E5A6F"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -751,11 +1045,21 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-copo.svg",
-    "gallery": ["images/demo/prod-copo.svg"],
+    "gallery": [
+      "images/demo/prod-copo.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-squeeze-personalizado", "prod-caneca-branca"],
-    "tags": ["copo", "festa", "brinde", "termico"],
+    "relatedProductIds": [
+      "prod-squeeze-personalizado",
+      "prod-caneca-branca"
+    ],
+    "tags": [
+      "copo",
+      "festa",
+      "brinde",
+      "termico"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": false,
@@ -782,7 +1086,12 @@
     "specifications": {
       "material": "Polímero ou MDF sublimável com argola metálica"
     },
-    "colors": [{ "name": "Branco", "hex": "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Branco",
+        "hex": "#FFFFFF"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -791,11 +1100,21 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-chaveiro.svg",
-    "gallery": ["images/demo/prod-chaveiro.svg"],
+    "gallery": [
+      "images/demo/prod-chaveiro.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-branca", "prod-kit-presente"],
-    "tags": ["chaveiro", "lembrancinha", "brinde", "festa"],
+    "relatedProductIds": [
+      "prod-caneca-branca",
+      "prod-kit-presente"
+    ],
+    "tags": [
+      "chaveiro",
+      "lembrancinha",
+      "brinde",
+      "festa"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": false,
@@ -823,7 +1142,12 @@
       "dimensions": "Consulte tamanhos disponíveis",
       "material": "Tecido Oxford/Microfibra com fibra siliconada"
     },
-    "colors": [{ "name": "Branca", "hex": "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Branca",
+        "hex": "#FFFFFF"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -832,11 +1156,22 @@
     "priceTiers": [],
     "availability": "disponivel",
     "image": "images/demo/prod-almofada.svg",
-    "gallery": ["images/demo/prod-almofada.svg"],
+    "gallery": [
+      "images/demo/prod-almofada.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-azulejo-personalizado", "prod-caneca-alca-coracao"],
-    "tags": ["almofada", "presente", "decoracao", "infantil", "amor"],
+    "relatedProductIds": [
+      "prod-azulejo-personalizado",
+      "prod-caneca-alca-coracao"
+    ],
+    "tags": [
+      "almofada",
+      "presente",
+      "decoracao",
+      "infantil",
+      "amor"
+    ],
     "isFeatured": false,
     "isBestseller": false,
     "isNew": false,
@@ -863,7 +1198,12 @@
     "specifications": {
       "material": "Itens personalizados combinados sob medida"
     },
-    "colors": [{ "name": "Personalizável", "hex": "#E12D6E" }],
+    "colors": [
+      {
+        "name": "Personalizável",
+        "hex": "#E12D6E"
+      }
+    ],
     "price": null,
     "promoPrice": null,
     "isPromoActive": false,
@@ -872,11 +1212,23 @@
     "priceTiers": [],
     "availability": "sob_encomenda",
     "image": "images/demo/prod-presente.svg",
-    "gallery": ["images/demo/prod-presente.svg"],
+    "gallery": [
+      "images/demo/prod-presente.svg"
+    ],
     "acceptsArts": true,
     "compatibleArtIds": [],
-    "relatedProductIds": ["prod-caneca-branca", "prod-almofada", "prod-chaveiro-personalizado"],
-    "tags": ["kit", "presente", "combo", "dia das maes", "aniversario"],
+    "relatedProductIds": [
+      "prod-caneca-branca",
+      "prod-almofada",
+      "prod-chaveiro-personalizado"
+    ],
+    "tags": [
+      "kit",
+      "presente",
+      "combo",
+      "dia das maes",
+      "aniversario"
+    ],
     "isFeatured": true,
     "isBestseller": false,
     "isNew": true,

@@ -33,7 +33,11 @@
     "segment": "sublimacao",
     "description": "Camisetas personalizadas para eventos, famílias, equipes, empresas e datas especiais.",
     "image": "images/demo/prod-camisa.svg",
-    "subcategories": ["Adulto", "Infantil", "Eventos e Equipes"],
+    "subcategories": [
+      "Adulto",
+      "Infantil",
+      "Eventos e Equipes"
+    ],
     "order": 2,
     "active": true,
     "showOnHome": true
@@ -46,7 +50,10 @@
     "segment": "sublimacao",
     "description": "Azulejos decorativos com suporte ou moldura para eternizar fotos, frases e homenagens.",
     "image": "images/demo/prod-azulejo.svg",
-    "subcategories": ["15x15 cm", "20x20 cm"],
+    "subcategories": [
+      "15x15 cm",
+      "20x20 cm"
+    ],
     "order": 3,
     "active": true,
     "showOnHome": true
@@ -59,7 +66,10 @@
     "segment": "sublimacao",
     "description": "Garrafas térmicas e squeezes personalizados ideais para academia, escola, trabalho e brindes.",
     "image": "images/demo/prod-squeeze.svg",
-    "subcategories": ["Squeeze alumínio", "Garrafa térmica"],
+    "subcategories": [
+      "Squeeze alumínio",
+      "Garrafa térmica"
+    ],
     "order": 4,
     "active": true,
     "showOnHome": true
@@ -72,7 +82,11 @@
     "segment": "sublimacao",
     "description": "Copos personalizados para festas, lembranças e uso diário.",
     "image": "images/demo/prod-copo.svg",
-    "subcategories": ["Long drink", "Copo térmico", "Taças"],
+    "subcategories": [
+      "Long drink",
+      "Copo térmico",
+      "Taças"
+    ],
     "order": 5,
     "active": true,
     "showOnHome": true
@@ -85,7 +99,11 @@
     "segment": "sublimacao",
     "description": "Chaveiros personalizados para lembrancinhas, brindes corporativos e presentes.",
     "image": "images/demo/prod-chaveiro.svg",
-    "subcategories": ["Polímero", "MDF", "Acrílico"],
+    "subcategories": [
+      "Polímero",
+      "MDF",
+      "Acrílico"
+    ],
     "order": 6,
     "active": true,
     "showOnHome": true
@@ -98,7 +116,11 @@
     "segment": "sublimacao",
     "description": "Almofadas macias personalizadas com fotos, personagens, temas e homenagens.",
     "image": "images/demo/prod-almofada.svg",
-    "subcategories": ["Quadrada", "Coração", "Decorativa"],
+    "subcategories": [
+      "Quadrada",
+      "Coração",
+      "Decorativa"
+    ],
     "order": 7,
     "active": true,
     "showOnHome": true
@@ -111,7 +133,11 @@
     "segment": "sublimacao",
     "description": "Kits criativos e itens especiais pensados para surpreender quem você ama.",
     "image": "images/demo/prod-presente.svg",
-    "subcategories": ["Kits comemorativos", "Porta-retratos", "Outros personalizados"],
+    "subcategories": [
+      "Kits comemorativos",
+      "Porta-retratos",
+      "Outros personalizados"
+    ],
     "order": 8,
     "active": true,
     "showOnHome": true

@@ -8,7 +8,15 @@
     "subcategory": "Dia das Mães",
     "description": "Arte delicada com ilustração botânica e tipografia elegante, personalizável com o nome da mãe ou dos filhos.",
     "image": "images/demo/art-dia-maes.svg",
-    "tags": ["mae", "dia das maes", "floral", "familia", "amor", "presente", "nome"],
+    "tags": [
+      "mae",
+      "dia das maes",
+      "floral",
+      "familia",
+      "amor",
+      "presente",
+      "nome"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-colorida",
@@ -34,7 +42,14 @@
     "subcategory": "Professores",
     "description": "Arte especial para homenagear professoras e educadoras, com espaço para colocar o nome da professora e da turma.",
     "image": "images/demo/art-professora.svg",
-    "tags": ["professora", "professor", "escola", "educacao", "profissao", "dia dos professores"],
+    "tags": [
+      "professora",
+      "professor",
+      "escola",
+      "educacao",
+      "profissao",
+      "dia dos professores"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-colorida",
@@ -58,7 +73,14 @@
     "subcategory": "Enfermeiros",
     "description": "Estampa dedicada aos profissionais de enfermagem e saúde, com batimentos cardíacos estilizados e personalização de nome.",
     "image": "images/demo/art-enfermagem.svg",
-    "tags": ["enfermeira", "enfermeiro", "enfermagem", "saude", "hospital", "profissao"],
+    "tags": [
+      "enfermeira",
+      "enfermeiro",
+      "enfermagem",
+      "saude",
+      "hospital",
+      "profissao"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-colorida",
@@ -81,7 +103,14 @@
     "subcategory": "Religiosos",
     "description": "Arte inspiradora com mensagem de fé, esperança e gratidão. Ideal para presentes diários e lembranças de grupos.",
     "image": "images/demo/art-religioso.svg",
-    "tags": ["religioso", "fe", "deus", "gratidao", "igreja", "bencao"],
+    "tags": [
+      "religioso",
+      "fe",
+      "deus",
+      "gratidao",
+      "igreja",
+      "bencao"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-perolada",
@@ -105,7 +134,15 @@
     "subcategory": "Dia dos Namorados",
     "description": "Arte romântica pensada especialmente para caneca mágica ou alça de coração, com opção de incluir foto do casal e datas.",
     "image": "images/demo/art-amor.svg",
-    "tags": ["amor", "namorados", "casal", "romantico", "foto", "coracao", "magica"],
+    "tags": [
+      "amor",
+      "namorados",
+      "casal",
+      "romantico",
+      "foto",
+      "coracao",
+      "magica"
+    ],
     "compatibleProductIds": [
       "prod-caneca-magica",
       "prod-caneca-alca-coracao",
@@ -129,7 +166,14 @@
     "subcategory": "Futebol",
     "description": "Arte temática esportiva personalizável com nome, número e cores de preferência do cliente.",
     "image": "images/demo/art-futebol.svg",
-    "tags": ["futebol", "time", "esporte", "masculino", "dia dos pais", "nome"],
+    "tags": [
+      "futebol",
+      "time",
+      "esporte",
+      "masculino",
+      "dia dos pais",
+      "nome"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-preta",
@@ -153,7 +197,14 @@
     "subcategory": "Dia dos Pais",
     "description": "Layout clássico em tons sóbrios para homenagear pais e avôs, com possibilidade de foto ou assinatura dos filhos.",
     "image": "images/demo/art-dia-pais.svg",
-    "tags": ["pai", "dia dos pais", "avo", "familia", "masculino", "homenagem"],
+    "tags": [
+      "pai",
+      "dia dos pais",
+      "avo",
+      "familia",
+      "masculino",
+      "homenagem"
+    ],
     "compatibleProductIds": [
       "prod-caneca-preta",
       "prod-caneca-branca",
@@ -176,7 +227,14 @@
     "subcategory": "Humor",
     "description": "Estampa bem-humorada para amantes de café e rotina de escritório. Combina muito bem com canecas de cafezinho ou com colher.",
     "image": "images/demo/art-humor-cafe.svg",
-    "tags": ["cafe", "humor", "escritorio", "frase", "divertida", "cafezinho"],
+    "tags": [
+      "cafe",
+      "humor",
+      "escritorio",
+      "frase",
+      "divertida",
+      "cafezinho"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-preta",
@@ -198,7 +256,15 @@
     "subcategory": "Games",
     "description": "Arte vibrante estilo neon/pixel para apaixonados por jogos, personalizável com o nickname do jogador.",
     "image": "images/demo/art-gamer.svg",
-    "tags": ["gamer", "games", "jogos", "neon", "aniversario", "infantil", "nickname"],
+    "tags": [
+      "gamer",
+      "games",
+      "jogos",
+      "neon",
+      "aniversario",
+      "infantil",
+      "nickname"
+    ],
     "compatibleProductIds": [
       "prod-caneca-preta",
       "prod-caneca-neon",
@@ -222,7 +288,14 @@
     "subcategory": "Infantil",
     "description": "Ilustração alegre de foguete, planetas e estrelas para encantar crianças em aniversários, volta às aulas e Dia das Crianças.",
     "image": "images/demo/art-infantil.svg",
-    "tags": ["infantil", "crianca", "escola", "aniversario", "dia das criancas", "squeeze"],
+    "tags": [
+      "infantil",
+      "crianca",
+      "escola",
+      "aniversario",
+      "dia das criancas",
+      "squeeze"
+    ],
     "compatibleProductIds": [
       "prod-caneca-colorida",
       "prod-caneca-branca",
@@ -245,7 +318,14 @@
     "subcategory": "Frases motivacionais",
     "description": "Design moderno e inspirador para acompanhar a rotina de estudos, trabalho e conquistas diárias.",
     "image": "images/demo/art-motivacional.svg",
-    "tags": ["frase", "motivacional", "trabalho", "feminino", "presente", "inspiracao"],
+    "tags": [
+      "frase",
+      "motivacional",
+      "trabalho",
+      "feminino",
+      "presente",
+      "inspiracao"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-marmorizada",
@@ -268,7 +348,14 @@
     "subcategory": "Aniversário",
     "description": "Arte festiva personalizável com idade, nome e data para tornar o aniversário inesquecível em canecas, camisas e lembrancinhas.",
     "image": "images/demo/art-aniversario.svg",
-    "tags": ["aniversario", "festa", "lembrancinha", "idade", "comemoracao", "brinde"],
+    "tags": [
+      "aniversario",
+      "festa",
+      "lembrancinha",
+      "idade",
+      "comemoracao",
+      "brinde"
+    ],
     "compatibleProductIds": [
       "prod-caneca-branca",
       "prod-caneca-colorida",
