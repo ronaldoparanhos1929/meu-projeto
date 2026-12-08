@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <defs>
+    <linearGradient id="ban" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C4B5D"/>
+      <stop offset="100%" stop-color="#0099C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" fill="url(#ban)"/>
+  <circle cx="1040" cy="110" r="220" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="940" cy="390" r="150" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="180" cy="420" r="130" fill="#FFFFFF" opacity="0.05"/>
+  <text x="1080" y="255" text-anchor="end" font-family="sans-serif" font-size="110" font-weight="800" fill="#FFFFFF" opacity="0.08">CATÁLOGO</text>
+  <text x="1080" y="305" text-anchor="end" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" opacity="0.22">TEMAS • PROFISSÕES • DATAS</text>
+</svg>

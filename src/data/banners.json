@@ -1,0 +1,41 @@
+[
+  {
+    "id": "banner-1",
+    "title": "Canecas Personalizadas do Seu Jeito",
+    "subtitle": "Escolha entre modelos tradicionais, mágicos, glitter, cromados e muito mais — e combine com dezenas de artes.",
+    "badge": "Carro-chefe da Vitrine",
+    "image": "images/demo/banner-canecas.svg",
+    "ctaText": "Explorar Canecas",
+    "ctaLink": "/produtos?categoria=canecas",
+    "order": 1,
+    "active": true,
+    "accentColor": "#0E5A6F",
+    "isDemo": true
+  },
+  {
+    "id": "banner-2",
+    "title": "Combine Arte + Produto em Segundos",
+    "subtitle": "Comece pela arte ou pelo modelo da caneca e veja na hora uma prévia ilustrativa antes de pedir no WhatsApp.",
+    "badge": "Experiência Exclusiva",
+    "image": "images/demo/banner-combinador.svg",
+    "ctaText": "Montar Combinação",
+    "ctaLink": "/combinar",
+    "order": 2,
+    "active": true,
+    "accentColor": "#E12D6E",
+    "isDemo": true
+  },
+  {
+    "id": "banner-3",
+    "title": "Catálogo de Artes por Temas e Profissões",
+    "subtitle": "Datas comemorativas, profissões, fé, frases, infantil e presentes especiais para encantar em qualquer ocasião.",
+    "badge": "Artes Organizadas",
+    "image": "images/demo/banner-artes.svg",
+    "ctaText": "Ver Galeria de Artes",
+    "ctaLink": "/artes",
+    "order": 3,
+    "active": true,
+    "accentColor": "#0099C6",
+    "isDemo": true
+  }
+]
