@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Instagram, LockKeyhole, MapPin, Clock, Sparkles } from 'lucide-react';
+import { Instagram, MapPin, Clock, Sparkles } from 'lucide-react';
 import { useCatalog } from '../hooks/useCatalog';
 import { resolveAssetUrl } from '../utils/assets';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
@@ -171,13 +171,7 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-4">
             <span>Vitrine Digital • Fechamento de pedidos pelo WhatsApp</span>
-            <Link
-              to="/admin"
-              className="inline-flex items-center gap-1 rounded-lg border border-slate-700 px-2.5 py-1 text-slate-300 transition hover:border-slate-500 hover:text-white"
-            >
-              <LockKeyhole className="h-3 w-3" />
-              <span>Administração</span>
-            </Link>
+            {/* Painel: acesse digitando /admin no endereço */}
           </div>
         </div>
       </div>

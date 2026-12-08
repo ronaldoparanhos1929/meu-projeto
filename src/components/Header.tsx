@@ -3,7 +3,6 @@ import { Link, NavLink } from 'react-router-dom';
 import {
   Instagram,
   Menu,
-  Settings,
   ShoppingBag,
   Sparkles,
   X,
@@ -117,14 +116,7 @@ export function Header() {
               <span>WhatsApp</span>
             </a>
 
-            <Link
-              to="/admin"
-              title="Painel Administrativo"
-              aria-label="Painel Administrativo"
-              className="hidden rounded-xl border border-slate-200 p-2 text-slate-500 transition hover:border-brand-300 hover:bg-slate-50 hover:text-brand-700 md:inline-flex"
-            >
-              <Settings className="h-4 w-4" />
-            </Link>
+            {/* Link do painel removido da vitrine: acesse digitando /admin no endereço */}
 
             <button
               type="button"
@@ -187,9 +179,6 @@ export function Header() {
             </NavLink>
             <NavLink to="/orcamento" onClick={() => setMobileOpen(false)} className={navLinkClass}>
               Lista de Orçamento ({totalCount})
-            </NavLink>
-            <NavLink to="/admin" onClick={() => setMobileOpen(false)} className={navLinkClass}>
-              Painel Administrativo
             </NavLink>
             <div className="mt-3 grid grid-cols-2 gap-2 border-t border-slate-100 pt-3">
               <a

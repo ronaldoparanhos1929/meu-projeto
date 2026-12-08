@@ -96,7 +96,8 @@ export function downloadSingleJsonFile(filename: string, data: unknown) {
 }
 
 export async function downloadCatalogPublishBundle(data: CatalogData): Promise<void> {
-  const { default: JSZip } = await import('jszip'); // só carrega ao clicar em baixar
+  // Carrega o JSZip só quando o botão de baixar é clicado (vitrine abre mais rápido)
+  const { default: JSZip } = await import('jszip');
   const zip = new JSZip();
   const dataFolder = zip.folder('src/data');
   if (!dataFolder) throw new Error('Falha ao gerar pacote de publicação.');
