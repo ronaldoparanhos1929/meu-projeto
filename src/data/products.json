@@ -1,5 +1,51 @@
 [
   {
+    "id": "prod-mxfb7xso",
+    "code": "AZ-1515",
+    "slug": "azulejo-15-por-15-az-1515",
+    "name": "Azulejo 15 por 15",
+    "categoryId": "cat-azulejos",
+    "subcategory": "",
+    "segment": "sublimacao",
+    "description": "rtewdhdfhfdhdfhdfhdf",
+    "features": [],
+    "specifications": {
+      "dimensions": "15 x 15",
+      "material": "Cerâmica"
+    },
+    "colors": [],
+    "price": 40,
+    "promoPrice": 35,
+    "isPromoActive": true,
+    "promoText": "",
+    "minQuantity": 1,
+    "priceTiers": [
+      {
+        "minQty": 10,
+        "unitPrice": 30
+      }
+    ],
+    "availability": "disponivel",
+    "image": "https://cdn.iset.io/assets/71429/produtos/800/azulejo-para-sublimacao-aladim-15x15-1080x1080-01.jpg",
+    "gallery": [
+      "https://cdn.iset.io/assets/71429/produtos/800/azulejo-para-sublimacao-aladim-15x15-1080x1080-01.jpg"
+    ],
+    "acceptsArts": true,
+    "compatibleArtIds": [],
+    "relatedProductIds": [],
+    "tags": [],
+    "isFeatured": false,
+    "isBestseller": false,
+    "isNew": true,
+    "active": true,
+    "mockupTemplate": {
+      "shape": "mug",
+      "baseColor": "#FFFFFF"
+    },
+    "isDemo": false,
+    "updatedAt": "2026-12-08T23:11:21.289Z"
+  },
+  {
     "id": "prod-caneca-branca",
     "code": "CN-001",
     "slug": "caneca-branca-tradicional",
