@@ -12,6 +12,7 @@ import { ProductDetailPage } from './pages/ProductDetailPage';
 import { ProductsCatalogPage } from './pages/ProductsCatalogPage';
 import { QuotePage } from './pages/QuotePage';
 import { SearchResultsPage } from './pages/SearchResultsPage';
+import { AdminGate } from './admin/AdminGate';
 
 const AdminLayout = lazy(() =>
   import('./admin/AdminLayout').then((m) => ({ default: m.AdminLayout }))
@@ -76,7 +77,7 @@ export function App() {
               </Route>
 
               {/* Painel Administrativo (carregamento sob demanda) */}
-              <Route path="/admin" element={<AdminLayout />}>
+              <Route path="/admin" element={<AdminGate><AdminLayout /></AdminGate>}>
                 <Route index element={<AdminDashboardPage />} />
                 <Route path="produtos" element={<AdminProductsPage />} />
                 <Route path="artes" element={<AdminArtsPage />} />
